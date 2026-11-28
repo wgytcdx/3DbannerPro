@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 625" width="400" height="625" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <filter id="cloudBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <!-- Soft floating cloud wisps -->
+  <g fill="#f0fdf4" filter="url(#cloudBlur)">
+    <ellipse cx="64" cy="148" rx="68" ry="12" opacity="0.22"/>
+    <ellipse cx="332" cy="242" rx="74" ry="14" opacity="0.2"/>
+    <ellipse cx="92" cy="466" rx="82" ry="13" opacity="0.16"/>
+    <ellipse cx="326" cy="488" rx="66" ry="11" opacity="0.14"/>
+  </g>
+  <!-- Soaring foreground birds -->
+  <g fill="none" stroke="#0f292e" stroke-width="1.8" stroke-linecap="round" opacity="0.82">
+    <path d="M136 146 Q142 140 148 145 Q154 140 160 146"/>
+    <path d="M166 126 Q171 121 176 125 Q181 121 186 126"/>
+    <path d="M118 164 Q122 160 126 163 Q130 160 134 164"/>
+    <path d="M276 118 Q281 113 286 117 Q291 113 296 118"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 625" width="400" height="625" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Minimal HUD corner brackets -->
+  <g stroke="#22d3ee" stroke-opacity="0.65" stroke-width="1.5" fill="none">
+    <path d="M46 76 L46 60 L62 60"/>
+    <path d="M354 76 L354 60 L338 60"/>
+  </g>
+  <text x="200" y="74" text-anchor="middle" fill="#67e8f9" opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" letter-spacing="2.4">SECTOR 09 // NEO-METRO 2084</text>
+  <!-- Title -->
+  <text x="200" y="504" text-anchor="middle" fill="#ffffff" filter="url(#neonGlow)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="27" letter-spacing="8" font-weight="700">NEON DRIFT</text>
+  <!-- Accent bar -->
+  <rect x="122" y="518" width="156" height="2" rx="1" fill="#f472b6"/>
+  <text x="200" y="540" text-anchor="middle" fill="#e879f9" opacity="0.92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" letter-spacing="2.6">CYBERNETIC PARALLAX SERIES</text>
+  <text x="200" y="558" text-anchor="middle" fill="#94a3b8" opacity="0.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="7.2" letter-spacing="2">3DBANNERPRO · NIGHT EDITION</text>
+</svg>

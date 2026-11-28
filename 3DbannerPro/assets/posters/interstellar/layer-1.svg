@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 625" width="400" height="625" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071124"/>
+      <stop offset="28%" stop-color="#13294b"/>
+      <stop offset="56%" stop-color="#476e94"/>
+      <stop offset="80%" stop-color="#9cbcd4"/>
+      <stop offset="100%" stop-color="#dce8f2"/>
+    </linearGradient>
+    <radialGradient id="nebula" cx="68%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#071124" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="farPeak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d5e5f2"/>
+      <stop offset="55%" stop-color="#7b9bb8"/>
+      <stop offset="100%" stop-color="#4e6d8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="625" fill="url(#sky)"/>
+  <rect width="400" height="400" fill="url(#nebula)"/>
+  <!-- Subtle planetary horizon arc -->
+  <ellipse cx="268" cy="142" rx="145" ry="26" fill="none" stroke="#bae6fd" stroke-opacity="0.16" stroke-width="1.5" transform="rotate(-14 268 142)"/>
+  <circle cx="268" cy="142" r="46" fill="#1e3a5f" fill-opacity="0.35" stroke="#e0f2fe" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Stars -->
+  <g fill="#f8fafc">
+    <circle cx="42" cy="48" r="1.2" opacity="0.85"/>
+    <circle cx="96" cy="34" r="0.9" opacity="0.7"/>
+    <circle cx="148" cy="68" r="1.4" opacity="0.9"/>
+    <circle cx="192" cy="40" r="0.8" opacity="0.65"/>
+    <circle cx="242" cy="54" r="1.1" opacity="0.8"/>
+    <circle cx="315" cy="44" r="1.5" opacity="0.9"/>
+    <circle cx="356" cy="76" r="1" opacity="0.75"/>
+    <circle cx="64" cy="112" r="1" opacity="0.6"/>
+    <circle cx="122" cy="128" r="1.2" opacity="0.75"/>
+    <circle cx="210" cy="108" r="0.9" opacity="0.55"/>
+    <circle cx="338" cy="128" r="1.1" opacity="0.7"/>
+    <circle cx="28" cy="158" r="0.9" opacity="0.5"/>
+    <circle cx="172" cy="162" r="1" opacity="0.55"/>
+    <circle cx="372" cy="166" r="1.2" opacity="0.65"/>
+  </g>
+  <!-- Distant snow mountain peaks -->
+  <path d="M-20 355 L46 250 L94 282 L156 208 L212 268 L266 218 L324 274 L376 226 L425 320 L425 635 L-20 635 Z" fill="url(#farPeak)"/>
+  <!-- Sunlit ridge highlights -->
+  <path d="M156 208 L182 270 L164 275 L146 244 Z" fill="#f1f7fc" opacity="0.62"/>
+  <path d="M266 218 L294 276 L278 280 L258 250 Z" fill="#f1f7fc" opacity="0.55"/>
+  <path d="M46 250 L68 292 L54 296 L38 274 Z" fill="#e8f3fb" opacity="0.5"/>
+</svg>

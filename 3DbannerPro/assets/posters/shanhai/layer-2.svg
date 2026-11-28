@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 625" width="400" height="625" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="peakMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a4e52"/>
+      <stop offset="55%" stop-color="#10323a"/>
+      <stop offset="100%" stop-color="#081a21"/>
+    </linearGradient>
+    <linearGradient id="valleyMist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3e8c8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f3e8c8" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#f3e8c8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a5f61"/>
+      <stop offset="45%" stop-color="#112d34"/>
+      <stop offset="100%" stop-color="#07141a"/>
+    </linearGradient>
+  </defs>
+  <!-- Rolling valley fog -->
+  <rect x="-20" y="275" width="440" height="82" fill="url(#valleyMist)"/>
+  <!-- Cascading mountain ridges -->
+  <path d="M-20 342 C34 276 86 286 140 344 C186 388 228 362 276 312 C320 266 368 278 420 330 L420 432 L-20 432 Z" fill="url(#peakMid)"/>
+  <!-- Gold sunlit edge on mountain -->
+  <path d="M276 312 C308 278 346 276 382 302" fill="none" stroke="#fde68a" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Mirror lake -->
+  <rect x="-20" y="408" width="440" height="220" fill="url(#lake)"/>
+  <!-- Sun shimmer reflection on water -->
+  <g stroke="#fde68a" stroke-linecap="round" opacity="0.46">
+    <line x1="214" y1="422" x2="282" y2="422" stroke-width="2"/>
+    <line x1="224" y1="432" x2="270" y2="432" stroke-width="1.6"/>
+    <line x1="232" y1="442" x2="262" y2="442" stroke-width="1.3"/>
+    <line x1="238" y1="452" x2="256" y2="452" stroke-width="1"/>
+  </g>
+</svg>

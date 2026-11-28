@@ -1,23 +1,186 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <title></title>
-    <link rel="stylesheet" href="3DbannerPro.css"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>3DbannerPro — 3D 视差卡片效果库</title>
+  <link rel="stylesheet" href="3DbannerPro.css">
 </head>
 <body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="3" width="16" height="18" rx="4" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M8 9.5L12 7L16 9.5L12 12L8 9.5Z" fill="currentColor"/>
+            <path d="M8 14L12 16.5L16 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__title">3DbannerPro</span>
+        <span class="brand__badge">v2.0</span>
+      </div>
 
+      <nav class="topbar__actions" aria-label="快捷操作">
+        <button type="button" class="top-btn is-active" id="btn-cruise" aria-pressed="true" title="切换自动巡航演示">
+          <span class="top-btn__dot" aria-hidden="true"></span>
+          <span>自动巡航</span>
+        </button>
+        <button type="button" class="top-btn" id="btn-theme" aria-pressed="false" title="切换深色/浅色主题">
+          <span id="theme-label">浅色展厅</span>
+        </button>
+        <a class="top-btn top-btn--link" href="https://github.com/wgytcdx/3DbannerPro" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
 
-<div data-offset="15" class="poster">
-    <div class="shine"></div>
-    <div data-offset="-2" class="layer-1"></div>
-    <div class="layer-2"></div>
-    <div data-offset="1" class="layer-3"></div>
-    <div data-offset="3" class="layer-4"></div>
-    <div data-offset="10" class="layer-5"></div>
-</div>
+  <main class="workspace">
+    <section class="stage" aria-label="3D 视差海报展示舞台">
+      <div class="stage-ambient" aria-hidden="true"></div>
 
-<script src="jquery-3.1.0.min.js"></script>
-<script src="3DbannerPro.js"></script>
+      <button type="button" class="gyro-btn" id="btn-gyro" aria-pressed="false" hidden>
+        体感模式
+      </button>
+
+      <div class="stage-viewport" id="stage-viewport">
+        <div
+          class="poster"
+          id="demo-poster"
+          data-offset="15"
+          tabindex="0"
+          role="region"
+          aria-label="3D 视差海报演示：移动指针、拖拽或使用方向键调整视角，按 Escape 复位"
+        >
+          <div class="shine poster__shine" aria-hidden="true"></div>
+          <div class="poster__layer layer-1" data-offset="-2" data-layer-label="L1 远景 (-2)" style="--layer-idx: 0"></div>
+          <div class="poster__layer layer-2" data-offset="0" data-layer-label="L2 中景 (0)" style="--layer-idx: 1"></div>
+          <div class="poster__layer layer-3" data-offset="1" data-layer-label="L3 主体 (+1)" style="--layer-idx: 2"></div>
+          <div class="poster__layer layer-4" data-offset="3" data-layer-label="L4 文案 (+3)" style="--layer-idx: 3"></div>
+          <div class="poster__layer layer-5" data-offset="10" data-layer-label="L5 前景 (+10)" style="--layer-idx: 4"></div>
+        </div>
+      </div>
+
+      <p class="stage-hint" id="stage-hint">移动指针或按住拖拽体验 3D 视差 · 方向键微调 / Esc 复位</p>
+
+      <div class="stage-footer">
+        <div class="preset-bar" role="radiogroup" aria-label="内置分层海报案例">
+          <button type="button" class="preset-card is-active" data-preset="interstellar" role="radio" aria-checked="true">
+            <span class="preset-card__thumb preset-card__thumb--interstellar" aria-hidden="true"></span>
+            <span class="preset-card__meta">
+              <span class="preset-card__name">星际冰雪</span>
+              <span class="preset-card__sub">Interstellar</span>
+            </span>
+          </button>
+          <button type="button" class="preset-card" data-preset="cyberpunk" role="radio" aria-checked="false">
+            <span class="preset-card__thumb preset-card__thumb--cyberpunk" aria-hidden="true"></span>
+            <span class="preset-card__meta">
+              <span class="preset-card__name">赛博都市</span>
+              <span class="preset-card__sub">Neon Drift</span>
+            </span>
+          </button>
+          <button type="button" class="preset-card" data-preset="shanhai" role="radio" aria-checked="false">
+            <span class="preset-card__thumb preset-card__thumb--shanhai" aria-hidden="true"></span>
+            <span class="preset-card__meta">
+              <span class="preset-card__name">山海插画</span>
+              <span class="preset-card__sub">Mist Peaks</span>
+            </span>
+          </button>
+        </div>
+
+        <button type="button" class="drawer-toggle" id="btn-drawer" aria-expanded="false" aria-controls="inspector-body">
+          <span>参数调节</span>
+          <span class="drawer-toggle__chevron" aria-hidden="true">▾</span>
+        </button>
+      </div>
+    </section>
+
+    <aside class="inspector" id="inspector-panel" aria-label="实时参数调试面板">
+      <div class="inspector__header">
+        <h2 class="inspector__title">参数调试</h2>
+        <span class="inspector__tag">INSPECTOR</span>
+      </div>
+
+      <div class="inspector__body" id="inspector-body">
+        <div class="control-group">
+          <h3 class="control-group__title">视差参数</h3>
+
+          <div class="control-item">
+            <div class="control-item__head">
+              <label for="ctrl-tilt">倾斜深度</label>
+              <output class="control-item__value" id="val-tilt" for="ctrl-tilt">15°</output>
+            </div>
+            <input class="range-input" id="ctrl-tilt" type="range" min="5" max="25" step="1" value="15">
+          </div>
+
+          <div class="control-item">
+            <div class="control-item__head">
+              <label for="ctrl-perspective">透视距离</label>
+              <output class="control-item__value" id="val-perspective" for="ctrl-perspective">1000px</output>
+            </div>
+            <input class="range-input" id="ctrl-perspective" type="range" min="500" max="1600" step="50" value="1000">
+          </div>
+
+          <div class="control-item">
+            <div class="control-item__head">
+              <label for="ctrl-shine">高光强度</label>
+              <output class="control-item__value" id="val-shine" for="ctrl-shine">0.28</output>
+            </div>
+            <input class="range-input" id="ctrl-shine" type="range" min="0" max="0.45" step="0.01" value="0.28">
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h3 class="control-group__title">视觉与原理</h3>
+
+          <label class="switch-row" for="ctrl-shadow">
+            <span class="switch-row__label">
+              <span>动态物理阴影</span>
+              <small>随倾角偏移远景投影</small>
+            </span>
+            <span class="switch">
+              <input id="ctrl-shadow" type="checkbox" checked>
+              <span class="switch__track" aria-hidden="true"></span>
+            </span>
+          </label>
+
+          <label class="switch-row" for="ctrl-explode">
+            <span class="switch-row__label">
+              <span>3D 图层拆解</span>
+              <small>沿 Z 轴展开 5 层视差结构</small>
+            </span>
+            <span class="switch">
+              <input id="ctrl-explode" type="checkbox">
+              <span class="switch__track" aria-hidden="true"></span>
+            </span>
+          </label>
+        </div>
+
+        <div class="control-group">
+          <h3 class="control-group__title">各层偏移倍率</h3>
+          <div class="offset-chips" aria-label="各图层视差倍率">
+            <span class="offset-chip"><b>L1</b> -2</span>
+            <span class="offset-chip"><b>L2</b> 0</span>
+            <span class="offset-chip"><b>L3</b> +1</span>
+            <span class="offset-chip"><b>L4</b> +3</span>
+            <span class="offset-chip"><b>L5</b> +10</span>
+          </div>
+
+          <details class="code-box">
+            <summary class="code-box__summary">查看当前 HTML / JS 配置</summary>
+            <pre class="code-box__pre" id="config-preview"></pre>
+          </details>
+        </div>
+
+        <div class="inspector__actions">
+          <button type="button" class="action-btn action-btn--secondary" id="btn-reset">重置参数</button>
+          <button type="button" class="action-btn action-btn--primary" id="btn-copy">复制配置</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="3DbannerPro.js"></script>
 </body>
 </html>

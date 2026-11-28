@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 625" width="400" height="625" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="glacierL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c2d9ea"/>
+      <stop offset="55%" stop-color="#7c9db8"/>
+      <stop offset="100%" stop-color="#415d78"/>
+    </linearGradient>
+    <linearGradient id="glacierR" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8e9f5"/>
+      <stop offset="50%" stop-color="#87a9c4"/>
+      <stop offset="100%" stop-color="#3c5670"/>
+    </linearGradient>
+    <linearGradient id="snowGround" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7e6f2"/>
+      <stop offset="35%" stop-color="#98b4cb"/>
+      <stop offset="72%" stop-color="#5a7691"/>
+      <stop offset="100%" stop-color="#22354a"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2eff8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e2eff8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e2eff8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Midground valley mist -->
+  <rect x="-20" y="255" width="440" height="125" fill="url(#mist)"/>
+  <!-- Left & right glacier walls -->
+  <path d="M-20 290 L72 325 L146 378 L-20 420 Z" fill="url(#glacierL)"/>
+  <path d="M420 278 L314 330 L248 380 L420 425 Z" fill="url(#glacierR)"/>
+  <!-- Ice ridge facets -->
+  <path d="M-20 290 L38 338 L-20 356 Z" fill="#eef6fc" opacity="0.45"/>
+  <path d="M420 278 L352 332 L380 354 L420 330 Z" fill="#f1f8fd" opacity="0.52"/>
+  <!-- Snow terrain plain -->
+  <path d="M-20 385 Q95 362 200 374 T420 378 L420 635 L-20 635 Z" fill="url(#snowGround)"/>
+  <!-- Terrain wind-carved contours -->
+  <path d="M-10 436 Q110 416 220 432 T415 424" fill="none" stroke="#e2eff8" stroke-opacity="0.34" stroke-width="2"/>
+  <path d="M-10 478 Q145 462 260 474 T415 468" fill="none" stroke="#cbdbe8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Deep vignette at bottom to keep title readable -->
+  <linearGradient id="bottomShade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0b1524" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#08101c" stop-opacity="0.82"/>
+  </linearGradient>
+  <rect x="0" y="455" width="400" height="170" fill="url(#bottomShade)"/>
+</svg>

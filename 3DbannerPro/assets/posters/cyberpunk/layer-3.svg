@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 625" width="400" height="625" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bridge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b0618"/>
+      <stop offset="50%" stop-color="#1d1138"/>
+      <stop offset="100%" stop-color="#0b0618"/>
+    </linearGradient>
+    <linearGradient id="neonRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <!-- Elevated wet walkway / rooftop edge -->
+  <path d="M-20 422 L420 422 L420 456 L-20 456 Z" fill="url(#bridge)"/>
+  <line x1="-20" y1="422" x2="420" y2="422" stroke="url(#neonRim)" stroke-width="2.5"/>
+  <!-- Neon reflections below -->
+  <ellipse cx="200" cy="436" rx="76" ry="8" fill="#22d3ee" opacity="0.22"/>
+  <ellipse cx="200" cy="442" rx="44" ry="5" fill="#f472b6" opacity="0.32"/>
+  <!-- Cyber figure standing on ledge -->
+  <g>
+    <!-- Long coat silhouette -->
+    <path d="M180 288 C176 276 224 276 220 288 L232 384 L212 380 L208 424 L196 424 L193 382 L187 424 L175 424 L176 382 L166 386 Z" fill="#0d081d" stroke="#22d3ee" stroke-width="1.2"/>
+    <!-- High tech collar -->
+    <path d="M183 282 L190 268 L210 268 L217 282 Z" fill="#1e103d" stroke="#f472b6" stroke-width="1.4"/>
+    <!-- Head & visor -->
+    <circle cx="200" cy="256" r="16" fill="#120a24" stroke="#38bdf8" stroke-width="1.2"/>
+    <rect x="187" y="252" width="26" height="6.5" rx="3" fill="#22d3ee"/>
+    <!-- Jacket glowing back stripe -->
+    <line x1="200" y1="286" x2="200" y2="352" stroke="#f472b6" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+    <circle cx="200" cy="296" r="4" fill="#22d3ee"/>
+  </g>
+</svg>

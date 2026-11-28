@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 625" width="400" height="625" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="mSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1d26"/>
+      <stop offset="32%" stop-color="#163a47"/>
+      <stop offset="62%" stop-color="#2c6e6b"/>
+      <stop offset="84%" stop-color="#d6b97b"/>
+      <stop offset="100%" stop-color="#17343b"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="62%" cy="30%" r="36%">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0b1d26" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="625" fill="url(#mSky)"/>
+  <rect width="400" height="440" fill="url(#sunGlow)"/>
+  <!-- Warm sun disc -->
+  <circle cx="248" cy="186" r="44" fill="#fde68a" opacity="0.92"/>
+  <circle cx="248" cy="186" r="54" fill="none" stroke="#fef3c7" stroke-opacity="0.24" stroke-width="1.5"/>
+  <!-- Far ink mountain silhouette -->
+  <path d="M-20 330 Q48 258 110 296 T230 250 T352 288 L420 264 L420 625 L-20 625 Z" fill="#1d4d52" opacity="0.78"/>
+</svg>

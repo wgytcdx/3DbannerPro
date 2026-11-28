@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 625" width="400" height="625" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="48%" stop-color="#dbe6f0"/>
+      <stop offset="100%" stop-color="#8da2b8"/>
+    </linearGradient>
+    <linearGradient id="suitDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9cb0c4"/>
+      <stop offset="100%" stop-color="#53687e"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#0f2942"/>
+      <stop offset="100%" stop-color="#071321"/>
+    </linearGradient>
+    <radialGradient id="castShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#132235" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#132235" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Ground contact shadow -->
+  <ellipse cx="202" cy="434" rx="56" ry="12" fill="url(#castShadow)"/>
+  <!-- Backpack life support -->
+  <rect x="163" y="218" width="74" height="82" rx="14" fill="url(#suitDark)" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Left Arm -->
+  <path d="M167 236 C152 246 146 286 143 316 C142 326 156 329 161 318 C166 296 171 268 175 256 Z" fill="url(#suit)" stroke="#7c92a8" stroke-width="1.2"/>
+  <ellipse cx="149" cy="326" rx="8.5" ry="10" fill="#475569"/>
+  <!-- Right Arm -->
+  <path d="M233 236 C248 248 254 288 257 318 C258 328 244 331 239 320 C234 297 229 269 225 256 Z" fill="url(#suit)" stroke="#7c92a8" stroke-width="1.2"/>
+  <ellipse cx="251" cy="327" rx="8.5" ry="10" fill="#475569"/>
+  <!-- Legs -->
+  <path d="M174 316 L166 418 C166 426 184 429 190 419 L197 338 Z" fill="url(#suit)" stroke="#7c92a8" stroke-width="1.2"/>
+  <path d="M226 316 L234 418 C234 426 216 429 210 419 L203 338 Z" fill="url(#suit)" stroke="#7c92a8" stroke-width="1.2"/>
+  <!-- Knee joints & boots -->
+  <rect x="168" y="366" width="24" height="10" rx="4" fill="#94a3b8" opacity="0.65"/>
+  <rect x="208" y="366" width="24" height="10" rx="4" fill="#94a3b8" opacity="0.65"/>
+  <path d="M164 414 L192 414 L194 428 C194 432 162 432 162 426 Z" fill="#334155"/>
+  <path d="M208 414 L236 414 L238 426 C238 432 206 432 206 428 Z" fill="#334155"/>
+  <!-- Torso -->
+  <path d="M168 232 C168 220 232 220 232 232 L228 324 C228 332 172 332 172 324 Z" fill="url(#suit)" stroke="#7c92a8" stroke-width="1.4"/>
+  <!-- Chest control unit & harness straps -->
+  <path d="M178 226 L184 322 M222 226 L216 322" stroke="#64748b" stroke-width="3.5" stroke-linecap="round" opacity="0.72"/>
+  <rect x="186" y="256" width="28" height="24" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <circle cx="194" cy="265" r="2.5" fill="#38bdf8"/>
+  <circle cx="204" cy="265" r="2.5" fill="#f59e0b"/>
+  <line x1="191" y1="273" x2="209" y2="273" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <!-- Collar ring -->
+  <ellipse cx="200" cy="224" rx="26" ry="7" fill="#475569" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Helmet -->
+  <circle cx="200" cy="196" r="27" fill="url(#suit)" stroke="#7c92a8" stroke-width="1.5"/>
+  <!-- Visor -->
+  <path d="M180 192 C180 179 220 179 220 192 C220 208 212 214 200 214 C188 214 180 208 180 192 Z" fill="url(#visor)" stroke="#94a3b8" stroke-width="1.6"/>
+  <!-- Visor reflection highlight -->
+  <path d="M186 189 C189 183 202 182 210 185 C202 188 193 192 187 198 Z" fill="#e0f2fe" opacity="0.52"/>
+  <!-- Rim light on helmet -->
+  <path d="M182 178 A25 25 0 0 1 218 178" fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round"/>
+</svg>

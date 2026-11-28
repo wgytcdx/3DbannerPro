@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 625" width="400" height="625" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070312"/>
+      <stop offset="35%" stop-color="#1a0b38"/>
+      <stop offset="68%" stop-color="#4d125d"/>
+      <stop offset="92%" stop-color="#b5177a"/>
+      <stop offset="100%" stop-color="#190826"/>
+    </linearGradient>
+    <linearGradient id="cyberSun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="48%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#c026d3"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="50%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#a855f7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070312" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="sunClip">
+      <circle cx="200" cy="236" r="88"/>
+    </clipPath>
+  </defs>
+  <rect width="400" height="625" fill="url(#cSky)"/>
+  <rect width="400" height="470" fill="url(#sunHalo)"/>
+  <!-- Cyber sun with retro scanlines -->
+  <g clip-path="url(#sunClip)">
+    <circle cx="200" cy="236" r="88" fill="url(#cyberSun)"/>
+    <g fill="#2b0c46" opacity="0.88">
+      <rect x="100" y="246" width="200" height="4"/>
+      <rect x="100" y="258" width="200" height="5.5"/>
+      <rect x="100" y="272" width="200" height="7"/>
+      <rect x="100" y="288" width="200" height="9"/>
+      <rect x="100" y="306" width="200" height="12"/>
+    </g>
+  </g>
+  <!-- Distant neon stars -->
+  <g fill="#f5d0fe">
+    <circle cx="52" cy="58" r="1.2" opacity="0.8"/>
+    <circle cx="118" cy="42" r="1" opacity="0.65"/>
+    <circle cx="288" cy="54" r="1.4" opacity="0.85"/>
+    <circle cx="344" cy="88" r="1.1" opacity="0.72"/>
+    <circle cx="72" cy="128" r="0.9" opacity="0.6"/>
+    <circle cx="322" cy="146" r="1.2" opacity="0.75"/>
+  </g>
+  <!-- Perspective cyber floor glow -->
+  <path d="M0 440 L400 440 L400 625 L0 625 Z" fill="#0d0521"/>
+  <g stroke="#e879f9" stroke-opacity="0.22" stroke-width="1">
+    <line x1="0" y1="452" x2="400" y2="452"/>
+    <line x1="0" y1="472" x2="400" y2="472"/>
+    <line x1="0" y1="502" x2="400" y2="502"/>
+    <line x1="0" y1="546" x2="400" y2="546"/>
+    <line x1="200" y1="440" x2="-40" y2="625"/>
+    <line x1="200" y1="440" x2="80" y2="625"/>
+    <line x1="200" y1="440" x2="200" y2="625"/>
+    <line x1="200" y1="440" x2="320" y2="625"/>
+    <line x1="200" y1="440" x2="440" y2="625"/>
+  </g>
+</svg>

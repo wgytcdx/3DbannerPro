@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 625" width="400" height="625" preserveAspectRatio="xMidYMid slice">
+  <!-- Top editorial corner mark -->
+  <text x="54" y="78" fill="#d1fae5" opacity="0.82" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="10" letter-spacing="4">东方意境 · 视差画卷</text>
+  <!-- Vermilion seal stamp -->
+  <rect x="320" y="60" width="24" height="24" rx="3" fill="#dc2626" opacity="0.88"/>
+  <text x="332" y="76" text-anchor="middle" fill="#fef2f2" font-family="'PingFang SC', 'Hiragino Sans GB', serif" font-size="11" font-weight="600">山</text>
+  <!-- Main Title -->
+  <text x="200" y="504" text-anchor="middle" fill="#fefce8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="28" letter-spacing="14" font-weight="500">山海纪</text>
+  <text x="200" y="530" text-anchor="middle" fill="#a7f3d0" opacity="0.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" letter-spacing="5" font-weight="500">MIST PEAKS</text>
+  <line x1="130" y1="544" x2="270" y2="544" stroke="#fde68a" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="200" y="562" text-anchor="middle" fill="#94a3b8" opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="7.2" letter-spacing="2">3DBANNERPRO · INK HORIZON</text>
+</svg>
